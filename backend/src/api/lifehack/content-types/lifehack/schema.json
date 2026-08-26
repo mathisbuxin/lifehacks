@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "lifehacks",
+  "info": {
+    "singularName": "lifehack",
+    "pluralName": "lifehacks",
+    "displayName": "Lifehack"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}
